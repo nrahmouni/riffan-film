@@ -8,5 +8,7 @@ export class MediaEngine{
     v.src=source.url;v.load();this.onTracks();onReady();
   }
   audioTracks(){if(this.mode==='hls'&&this.engine)return this.engine.audioTracks.map((x,i)=>({id:i,label:x.name||x.lang||'Audio '+(i+1)}));if(this.mode==='dash'&&this.engine)return this.engine.getTracksFor('audio').map((x,i)=>({id:i,label:x.lang||'Audio '+(i+1)}));return Array.from(this.video.audioTracks||[]).map((x,i)=>({id:i,label:x.label||x.language||'Audio '+(i+1)}));}
+  subtitleTracks(){return Array.from(this.video.textTracks||[]).filter(t=>t.kind==='subtitles'||t.kind==='captions').map((t,i)=>({id:i,label:t.label||t.language||'Subtítulos '+(i+1),language:t.language}));}
+  setSubtitle(i){Array.from(this.video.textTracks||[]).filter(t=>t.kind==='subtitles'||t.kind==='captions').forEach((t,n)=>t.mode=n===i?'showing':'disabled');}
   setAudio(i){if(this.mode==='hls'&&this.engine)this.engine.audioTrack=i;else if(this.mode==='dash'&&this.engine){const t=this.engine.getTracksFor('audio')[i];if(t)this.engine.setCurrentTrack(t);}else Array.from(this.video.audioTracks||[]).forEach((t,n)=>t.enabled=n===i);}
 }

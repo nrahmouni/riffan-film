@@ -1,13 +1,14 @@
 {
   "name": "riffan-film",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node src/server.mjs",
     "media": "sh scripts/generate-media.sh",
     "test": "node --test",
-    "check": "node --check src/server.mjs && node --check src/fastload.mjs && node --check src/metadata.mjs && node --check public/app.js && node --check public/player.js"
+    "check": "node --check src/server.mjs && node --check src/fastload.mjs && node --check src/metadata.mjs && node --check public/app.js && node --check public/player.js && node --check src/import-media.mjs && node --check src/library.mjs",
+    "import": "node src/import-media.mjs"
   },
   "engines": {
     "node": ">=22"

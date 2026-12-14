@@ -8,3 +8,5 @@
 #md-year{width:105px}#metadata-filters[hidden]{display:none}.cast-grid{display:flex;gap:12px;overflow:auto;margin:15px 0}.cast-card{min-width:100px;max-width:100px;display:grid;align-content:start;gap:5px;font-size:13px}.cast-card img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:8px}.cast-card small,.episode-card small{color:var(--muted)}.episode-grid{display:grid;gap:10px;margin:12px 0}.episode-card{display:grid;grid-template-columns:110px 1fr;gap:6px 12px;text-align:left;background:var(--panel);padding:10px;border-radius:10px}.episode-card img{width:110px;aspect-ratio:16/9;object-fit:cover;grid-row:span 3;border-radius:6px}.episode-card p{margin:0;font-size:13px;color:var(--muted);grid-column:2}.episode-card strong,.episode-card small{grid-column:2}#metadata-detail .rail{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}a{color:var(--accent)}
 
 #availability{font-size:13px}.tile:disabled,button:disabled{opacity:.55;cursor:not-allowed}#md-lang{max-width:170px}
+
+#player-metrics{font-variant-numeric:tabular-nums;font-size:12px}#player-tools button{min-height:44px}
