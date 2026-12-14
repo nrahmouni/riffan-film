@@ -1,0 +1,11 @@
+name: riffan-film
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    environment:
+      PORT: 3000
+    expose:
+      - '3000'
+    security_opt:
+      - no-new-privileges:true

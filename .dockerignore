@@ -1,0 +1,8 @@
+.git
+.github
+.env*
+node_modules
+docs
+test
+private
+media/*.mp4

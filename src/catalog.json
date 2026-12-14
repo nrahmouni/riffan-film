@@ -1,0 +1,4 @@
+[
+ {"id":"horizonte","type":"movie","title":"Horizonte","description":"Pieza audiovisual de demostración creada para probar la experiencia de reproducción.","year":2026,"genre":"Demostración","theme":"#2b597c","episodes":[{"id":"film","title":"Película","sources":[{"id":"h720","url":"/media/horizonte-720.mp4","language":"und","quality":720},{"id":"h480","url":"/media/horizonte-480.mp4","language":"und","quality":480}]}]},
+ {"id":"orbita","type":"series","title":"Órbita","description":"Serie de prueba con dos episodios para validar continuidad y precarga.","year":2026,"genre":"Demostración","theme":"#824c60","episodes":[{"id":"s1e1","title":"T1 · E1 · Inicio","sources":[{"id":"o1","url":"/media/orbita-1.mp4","language":"und","quality":480}]},{"id":"s1e2","title":"T1 · E2 · Continuación","sources":[{"id":"o2","url":"/media/orbita-2.mp4","language":"und","quality":480}]}]}
+]
