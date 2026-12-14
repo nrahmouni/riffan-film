@@ -11,3 +11,6 @@ Importación de archivos MP4 propios mediante identificadores TMDB, caché persi
 
 ## v0.6
 Índice informativo parcial de portada observado el 15 de diciembre de 2026: 99 títulos. No requiere token TMDB para mostrar nombres. No contiene archivos, enlaces de vídeo ni extractores. No sustituye a la biblioteca autorizada ni a la API de TMDB. No realiza crawling automático.
+
+## v0.7
+The public metadata index is rendered on the server (first 40 of 99 titles), independent of JavaScript and TMDB token. Production defaults to an empty playback library rather than synthetic demo titles. Existing CATALOG_FILE mounts are preserved. Assets use versioned URLs and no-store headers. /api/health reports version, index count and demo setting. No commercial video sources were added.
