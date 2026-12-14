@@ -1,0 +1,43 @@
+[
+  {
+    "id": "example-movie",
+    "type": "movie",
+    "title": "Título autorizado de ejemplo",
+    "tmdbId": 123456,
+    "episodes": [
+      {
+        "id": "film",
+        "title": "Película",
+        "languages": [
+          "es-es",
+          "en"
+        ],
+        "sources": [],
+        "providerIds": [
+          "authorized-cdn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "example-series",
+    "type": "series",
+    "title": "Serie autorizada de ejemplo",
+    "tmdbId": 123457,
+    "episodes": [
+      {
+        "id": "s1e1",
+        "season": 1,
+        "number": 1,
+        "title": "Episodio 1",
+        "languages": [
+          "es-mx"
+        ],
+        "sources": [],
+        "providerIds": [
+          "authorized-cdn"
+        ]
+      }
+    ]
+  }
+]

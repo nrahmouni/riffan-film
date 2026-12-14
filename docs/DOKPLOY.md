@@ -12,3 +12,6 @@ No cambiar puertos, dominios ni servicios de Riffan TV. Construir solo riffan-fi
 
 ## v0.3 — catálogo TMDB
 Configurar TMDB_API_TOKEN (API Read Access Token) en Environment del servicio riffan-film, guardar y redesplegar. Nunca copiar tokens de otra aplicación. La ficha y temporadas se solicitan bajo demanda. La demo y los medios autorizados se mantienen independientes; un resultado de metadatos no implica vídeo disponible. No se necesitan cambios en Riffan TV.
+
+## v0.4 — biblioteca vinculada y disponibilidad
+CATALOG_FILE apunta a un JSON montado en /app/data (o usa la demo incorporada). Relee los cambios sin reiniciar. Cada película/serie puede llevar tmdbId, imdbId; cada episodio tiene id, season, number, languages y sources. Para usar adaptadores propios en un episodio, declarar providerIds explícitamente y configurar el correspondiente identificador en PROVIDERS_FILE. El archivo debe representar derechos de distribución existentes. Ver library.example.json. No se consultan proveedores para títulos arbitrarios de TMDB. Solo se ofrecen fuentes normalizadas y orígenes permitidos. Si el catálogo configurado es inválido, se desactiva la reproducción hasta corregirlo. El estado de configuración puede verificarse en /api/config. No modificar servicios de Riffan TV.
