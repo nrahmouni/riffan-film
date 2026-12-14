@@ -9,3 +9,6 @@ El repositorio nrahmouni/riffan-film se despliega como proyecto independiente. N
 
 ## v0.2
 No cambiar puertos, dominios ni servicios de Riffan TV. Construir solo riffan-film. Si el autodeploy está conectado, un push a main puede iniciar la compilación. Para retener salud entre despliegues, montar un volumen exclusivo de Riffan Film en /app/data (UID 1000 escribible). Opcional: TMDB_API_TOKEN en Environment para metadatos. CATALOG_FILE y PROVIDERS_FILE deben apuntar a archivos administrados por ti dentro del contenedor; MEDIA_ORIGINS enumera los orígenes HTTPS de tus APIs/CDN autorizados, separados por comas. No hacen falta credenciales para arrancar la demo. Los proveedores devuelven JSON {sources:[{id,url,type,quality,language,expiresAt,subtitles:[]}]} y deben permitir CORS para los manifiestos y segmentos de vídeo. No insertar contraseñas en archivos de Git. La API de proveedores no es un proxy de URL arbitraria.
+
+## v0.3 — catálogo TMDB
+Configurar TMDB_API_TOKEN (API Read Access Token) en Environment del servicio riffan-film, guardar y redesplegar. Nunca copiar tokens de otra aplicación. La ficha y temporadas se solicitan bajo demanda. La demo y los medios autorizados se mantienen independientes; un resultado de metadatos no implica vídeo disponible. No se necesitan cambios en Riffan TV.

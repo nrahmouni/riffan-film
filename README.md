@@ -1,4 +1,6 @@
-# Riffan Film v0.2
-Plataforma web independiente de Riffan TV. Implementación original inspirada en los mecanismos estudiados en ClipBox: catálogo de vídeo autorizado, metadatos TMDB opcionales, adaptadores concurrentes, FastLoad, caché y salud, HLS/DASH/MP4, WebVTT, favoritos, progreso y navegación web móvil/TV.
+# Riffan Film v0.3
+Plataforma web independiente de Riffan TV. Implementación original inspirada en los mecanismos estudiados en ClipBox: catálogo de vídeo autorizado, metadatos TMDB opcionales (tendencias, búsqueda, filtros, reparto, temporadas y episodios), adaptadores concurrentes, FastLoad, caché y salud, HLS/DASH/MP4, WebVTT, favoritos, progreso y navegación web móvil/TV.
 El catálogo incluido es sintético. No incluye fuentes de ClipBox, sus binarios ni secretos. La comparación completa y los módulos pendientes están en [docs/CLIPBOX_PARIDAD.md](docs/CLIPBOX_PARIDAD.md).
 Node.js 22 + FFmpeg: `npm run media && npm test && npm start`. Para probar HLS/DASH en navegador sin Docker, instalar dependencias y copiar sus bundles a public/vendor; Docker lo hace automáticamente. Desplegar como aplicación independiente en Dokploy, puerto 3000. Opcional TMDB_API_TOKEN y volumen /app/data. Ver [Dokploy](docs/DOKPLOY.md).
+
+Inventario de referencia: [registro ClipBox](docs/CLIPBOX_REGISTRO.md). Las entradas no están conectadas ni verificadas como fuentes autorizadas.
