@@ -6,3 +6,6 @@ El repositorio nrahmouni/riffan-film se despliega como proyecto independiente. N
 4. Asociar dominio propio. Propuesta: riffanfilm.duckdns.org (no verificada), apuntar al VPS y activar HTTPS.
 5. Desplegar y comprobar logs, /api/health, /api/catalog, reproducción y certificado.
 6. No necesita PostgreSQL ni Redis para el demo. Guardar credenciales futuras solo en Environment de Dokploy, nunca en Git. Crear usuario/base de datos dedicados y ACL Redis separada cuando se implementen adaptadores.
+
+## v0.2
+No cambiar puertos, dominios ni servicios de Riffan TV. Construir solo riffan-film. Si el autodeploy está conectado, un push a main puede iniciar la compilación. Para retener salud entre despliegues, montar un volumen exclusivo de Riffan Film en /app/data (UID 1000 escribible). Opcional: TMDB_API_TOKEN en Environment para metadatos. CATALOG_FILE y PROVIDERS_FILE deben apuntar a archivos administrados por ti dentro del contenedor; MEDIA_ORIGINS enumera los orígenes HTTPS de tus APIs/CDN autorizados, separados por comas. No hacen falta credenciales para arrancar la demo. Los proveedores devuelven JSON {sources:[{id,url,type,quality,language,expiresAt,subtitles:[]}]} y deben permitir CORS para los manifiestos y segmentos de vídeo. No insertar contraseñas en archivos de Git. La API de proveedores no es un proxy de URL arbitraria.

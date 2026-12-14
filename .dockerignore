@@ -6,3 +6,7 @@ docs
 test
 private
 media/*.mp4
+data
+public/vendor
+media/adaptive
+media/*.vtt

@@ -1,0 +1,18 @@
+{
+  "providers": [
+    {
+      "id": "authorized-cdn",
+      "enabled": false,
+      "endpoint": "https://your-authorized-cdn.example/catalog/resolve",
+      "languages": [
+        "es-ES",
+        "es-MX",
+        "en",
+        "fr",
+        "ar",
+        "und"
+      ],
+      "maxQuality": 2160
+    }
+  ]
+}

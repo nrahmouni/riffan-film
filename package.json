@@ -1,1 +1,19 @@
-{"name":"riffan-film","version":"0.1.0","private":true,"type":"module","scripts":{"start":"node src/server.mjs","media":"sh scripts/generate-media.sh","test":"node --test","check":"node --check src/server.mjs && node --check public/app.js"},"engines":{"node":">=22"}}
+{
+  "name": "riffan-film",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "media": "sh scripts/generate-media.sh",
+    "test": "node --test",
+    "check": "node --check src/server.mjs && node --check src/fastload.mjs && node --check src/metadata.mjs && node --check public/app.js && node --check public/player.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "hls.js": "1.7.5",
+    "dashjs": "4.7.4"
+  }
+}

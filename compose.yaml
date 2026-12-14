@@ -9,3 +9,7 @@ services:
       - '3000'
     security_opt:
       - no-new-privileges:true
+    volumes:
+      - riffan-film-data:/app/data
+volumes:
+  riffan-film-data:
