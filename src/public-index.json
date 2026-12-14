@@ -1,0 +1,709 @@
+{
+  "source": "Movidy",
+  "observedDate": "2026-12-15",
+  "scope": "Índice parcial de portada; no es un catálogo de disponibilidad audiovisual.",
+  "items": [
+    {
+      "type": "movie",
+      "title": "Conclave",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "After We Fell (After: Almas perdidas)",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
+      "groups": [
+        "Estrenos",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "The Accountant 2 (El contador 2)",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Código: Venganza",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "La Odisea",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Silent Night (Venganza silenciosa)",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Fall 2: Deadpoint",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Spider-Man: Un nuevo día",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Animales",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "La noche del demonio: Están entre nosotros",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Toy Story 5",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "El último viaje del Demeter",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Angels Fallen: Warriors of Peace",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Supergirl",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Amos del Universo",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "El día de la revelación",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Scary Movie 6: Terroríficamente incorrecta",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "El diablo viste a la moda 2",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Michael",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Backrooms: Sin Salida",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "M3GAN 2.0",
+      "groups": [
+        "Estrenos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Cecilia, una luz de mañana",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Tiempo de victoria",
+      "groups": [
+        "Añadidos",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Iron Maiden: Burning Ambition",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Kissing Is the Easy Part",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "En nombre de otro",
+      "groups": [
+        "Añadidos",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Un mal día",
+      "groups": [
+        "Añadidos",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Viene y va",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Jim Queen",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Hot Milk",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "groups": [
+        "Añadidos",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "DRAGN",
+      "groups": [
+        "Añadidos",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Drummer Boy",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Snoopy presenta: 12 días para Navidad",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Virtuosas",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Jimpa",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Días de agosto",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Permafrost",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Marsupilami",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Kakeru (Sheep in the Box)",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "El último mono",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Scorpion",
+      "groups": [
+        "Añadidos",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "A ojos de otros",
+      "groups": [
+        "Añadidos"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Yellowjackets",
+      "groups": [
+        "Series actualizadas",
+        "Top 10"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Tom y Lola",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Honey",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Scrubs (2026)",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Los Simpsons",
+      "groups": [
+        "Series actualizadas",
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "My Favorite Murder",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Ranma 1/2",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Vertex Force",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Strange: Junji Ito’s Strange Stories for Sleepless Nights",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Black Clover",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "The Vermilion Mask",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "#I'm Looking for Zombie",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Gift (2026)",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Canada's Drag Race",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Así es Florida, tío",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "La ley de Alicia",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Cupertino",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Equipo de Investigación",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Merry Berry Love",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Boston Blue",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Dexter: Resurrección",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "La Voz España",
+      "groups": [
+        "Series actualizadas"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Avatar: The Way of Water (Avatar: El camino del agua)",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Deadpool y Lobezno - Deadpool 3",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Avatar",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Súper Mario Bros: La película",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "El gato con botas: El último deseo",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "John Wick 4",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Dragon Ball Super: Super Hero",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Thor: Love and Thunder",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Terrifier",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Venom: El último baile",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Oppenheimer",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Black Adam",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Black Panther: Wakanda Forever",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Culpa mía",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "La sustancia",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "movie",
+      "title": "Barbie",
+      "groups": [
+        "Películas populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Juego de Tronos",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "La casa del Dragón",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "The Last of Us",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "The Walking Dead",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Rick y Morty",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "The Boys",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "From",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Stranger Things",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Anatomia de Grey",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "El señor de los anillos: Los anillos de poder",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "American Horror Story",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "911",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Euphoria",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Loki",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Breaking Bad",
+      "groups": [
+        "Series populares"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Física o química: La nueva generación",
+      "groups": [
+        "Top 10"
+      ]
+    },
+    {
+      "type": "series",
+      "title": "Percy Jackson y los dioses del Olimpo",
+      "groups": [
+        "Top 10"
+      ]
+    }
+  ]
+}

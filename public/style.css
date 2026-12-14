@@ -10,3 +10,5 @@
 #availability{font-size:13px}.tile:disabled,button:disabled{opacity:.55;cursor:not-allowed}#md-lang{max-width:170px}
 
 #player-metrics{font-variant-numeric:tabular-nums;font-size:12px}#player-tools button{min-height:44px}
+
+#public-index-section{margin:28px 0}#public-index-section[hidden]{display:none}#public-more{display:block;margin:18px auto}#public-more[hidden]{display:none}

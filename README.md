@@ -8,3 +8,6 @@ Inventario de referencia: [registro ClipBox](docs/CLIPBOX_REGISTRO.md). Las entr
 La biblioteca administrada se vincula a TMDB por identificadores, con disponibilidad por episodio, preferencia de idioma/calidad y recarga de configuración. Véase [biblioteca de ejemplo](docs/library.example.json). La configuración real de medios sigue siendo necesaria.
 
 Importación de archivos MP4 propios mediante identificadores TMDB, caché persistente local, métricas de reproducción, recuperación de pausas y subtítulos. Ver DOKPLOY.md. No se incluyen películas comerciales ni credenciales.
+
+## v0.6
+Índice informativo parcial de portada observado el 15 de diciembre de 2026: 99 títulos. No requiere token TMDB para mostrar nombres. No contiene archivos, enlaces de vídeo ni extractores. No sustituye a la biblioteca autorizada ni a la API de TMDB. No realiza crawling automático.

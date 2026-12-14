@@ -53,3 +53,28 @@ async function loadSeason(item,number,version){const v=++seasonVersion;$('md-epi
 async function loadGenres(){const v=++genreVersion,kind=filter==='series'||$('md-kind').value==='tv'?'tv':'movie';try{const data=await metadataGet('/api/genres',{kind});if(v!==genreVersion)return;$('md-genre').replaceChildren(new Option('Todos',''),...data.genres.map(g=>new Option(g.name,String(g.id))));}catch{}}
 for(const id of ['md-kind','md-section','md-genre','md-year','md-country','md-lang'])$(id).onchange=()=>{if(id==='md-lang')save('rf:metadata-language',$('md-lang').value);if(id==='md-kind'||id==='md-lang')loadGenres();metadataPage=1;refreshMetadata();};
 for(const b of document.querySelectorAll('nav button'))b.addEventListener('click',()=>loadGenres());
+
+let publicPage=1,publicVersion=0,publicTimer;
+async function refreshPublicIndex(append=false){
+ const panel=$('public-index-section');panel.hidden=filter==='favorites';
+ if(panel.hidden){publicVersion++;return;}
+ const version=++publicVersion;if(!append){publicPage=1;$('public-index-list').replaceChildren();}
+ $('public-index-status').textContent='Cargando índice…';$('public-more').disabled=true;
+ try{
+  const kind=filter==='all'?'all':filter==='series'?'series':'movie';
+  const params=new URLSearchParams({q:$('search').value.trim(),kind,group:$('public-group').value,page:String(publicPage)});
+  const r=await fetch('/api/public-index?'+params);if(!r.ok)throw Error('Index unavailable');
+  const data=await r.json();if(version!==publicVersion)return;
+  const group=$('public-group'),value=group.value;group.replaceChildren(new Option('Todas',''),...data.groups.map(g=>new Option(g,g)));if(data.groups.includes(value))group.value=value;
+  $('public-index-list').append(...data.results.map(x=>makeTile(x)));
+  $('public-count').textContent=data.total+' títulos';$('public-index-status').textContent=data.total?'':'No hay títulos que coincidan.';
+  $('public-more').hidden=publicPage>=data.totalPages;
+ }catch{if(version===publicVersion){$('public-index-status').textContent='No se pudo cargar el índice.';if(append)publicPage=Math.max(1,publicPage-1);}}
+ finally{if(version===publicVersion)$('public-more').disabled=false;}
+}
+$('public-group').onchange=()=>refreshPublicIndex();
+$('public-more').onclick=()=>{publicPage++;refreshPublicIndex(true);};
+$('search').addEventListener('input',()=>{clearTimeout(publicTimer);publicTimer=setTimeout(()=>refreshPublicIndex(),250);});
+for(const button of document.querySelectorAll('nav button'))button.addEventListener('click',()=>{$('public-group').value='';refreshPublicIndex();});
+$('explore').onclick=()=>$(filter==='favorites'?'catalog-section':'public-index-section').scrollIntoView({behavior:'smooth'});
+refreshPublicIndex();
