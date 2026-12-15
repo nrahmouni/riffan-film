@@ -23,3 +23,6 @@ FastLoad persiste resultados de archivos locales y salud en STATE_FILE si /app/d
 
 ## v0.7 — comprobar el despliegue
 La portada contiene 40 fichas renderizadas directamente por el servidor, del índice de 99 títulos. Se desactiva el catálogo de pruebas por defecto en producción. No eliminar montajes de medios existentes ni servicios de Riffan TV. Tras desplegar el nuevo commit, /api/health debe responder version: 0.7.0, indexTitles: 99, demoMode: false. /api/public-index permite comprobar los 99 títulos paginados. Si la versión es distinta, redeplegar únicamente riffan-film desde main. El índice es informativo, no una colección de vídeos.
+
+## v0.8 — sincronización de metadatos
+El Dockerfile activa MOVIDY_SYNC=1; se puede desactivar con 0 en Environment. Montar /app/data para conservar MOVIDY_CACHE_FILE=/app/data/movidy-index.json. Actualización cada 15 minutos, máximo 8 páginas de listado por ciclo, copia anterior si hay errores. /api/index-status indica total, último éxito, páginas pendientes y errores. MOVIDY_METADATA_FEED es opcional: solo una URL HTTPS de metadatos de movidy.work o movidy.pw, sin redirecciones. No se garantiza el catálogo histórico completo ni se extraen URLs de reproducción. Para reproducción usar CATALOG_FILE y proveedores autorizados configurados.

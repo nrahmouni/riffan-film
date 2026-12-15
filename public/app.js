@@ -1,4 +1,4 @@
-import {MediaEngine} from './player.js?v=0.7.0';
+import {MediaEngine} from './player.js?v=0.8.0';
 const $=id=>document.getElementById(id); const video=$('video'),dialog=$('detail');
 function load(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}}
 function save(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch{}}
@@ -67,7 +67,7 @@ async function refreshPublicIndex(append=false){
   const data=await r.json();if(version!==publicVersion)return;
   const group=$('public-group'),value=group.value;group.replaceChildren(new Option('Todas',''),...data.groups.map(g=>new Option(g,g)));if(data.groups.includes(value))group.value=value;
   if(!append)$('public-index-list').replaceChildren();$('public-index-list').append(...data.results.map(x=>makeTile(x)));
-  $('public-count').textContent=data.total+' títulos';$('public-index-status').textContent=data.total?'':'No hay títulos que coincidan.';
+  $('public-count').textContent=data.total+' títulos';$('public-index-status').textContent=data.total?'':'No hay títulos que coincidan.';const sync=data.sync;if(sync?.enabled){$('sync-status').textContent=sync.running?'Actualizando catálogo…':sync.error?'Índice conservado · '+sync.error:sync.lastSuccess?'Actualizado '+new Date(sync.lastSuccess).toLocaleString('es-ES'):'Esperando primera sincronización';}
   $('public-more').hidden=publicPage>=data.totalPages;
  }catch{if(version===publicVersion){$('public-index-status').textContent='No se pudo actualizar el índice. Se conservan los títulos cargados.';if(append)publicPage=Math.max(1,publicPage-1);}}
  finally{if(version===publicVersion)$('public-more').disabled=false;}
@@ -80,5 +80,9 @@ $('explore').onclick=()=>$(filter==='favorites'?'catalog-section':'public-index-
 refreshPublicIndex();
 
 fetch('/api/health',{cache:'no-store'}).then(async r=>{if(!r.ok)throw Error('health');return r.json();}).then(info=>{
- $('release-status').textContent=info.version==='0.7.0'?'Servidor v'+info.version+' · '+info.indexTitles+' fichas indexadas':'Versión del servidor distinta de la interfaz. Revisar despliegue.';
+ $('release-status').textContent=info.version==='0.8.0'?'Servidor v'+info.version+' · '+info.indexTitles+' fichas indexadas':'Versión del servidor distinta de la interfaz. Revisar despliegue.';
 }).catch(()=>{$('release-status').textContent='No se pudo comprobar el estado del servidor.';});
+
+let lastIndexSync=null;
+async function checkIndexUpdate(){try{const r=await fetch('/api/index-status',{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(!d.enabled)return;$('sync-status').textContent=d.running?'Actualizando catálogo…':d.error?'Índice conservado · '+d.error:d.lastSuccess?'Actualizado '+new Date(d.lastSuccess).toLocaleString('es-ES'):'Esperando primera sincronización';if(d.lastSuccess&&d.lastSuccess!==lastIndexSync){const old=lastIndexSync;lastIndexSync=d.lastSuccess;if(!dialog.open&&filter!=='favorites'&&(old!==null||publicPage===1))refreshPublicIndex();}}catch{}}
+checkIndexUpdate();setInterval(checkIndexUpdate,30000);

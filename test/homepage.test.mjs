@@ -16,13 +16,13 @@ test('production exposes real index in initial HTML without demo library',async(
  const base='http://127.0.0.1:'+server.address().port;
  try{
   const health=await (await fetch(base+'/api/health')).json();
-  assert.equal(health.version,'0.7.0');assert.equal(health.indexTitles,99);assert.equal(health.demoMode,false);
+  assert.equal(health.version,'0.8.0');assert.equal(health.indexTitles,99);assert.equal(health.demoMode,false);
   const r=await fetch(base+'/');const html=await r.text();
   assert.equal(r.status,200);assert.match(r.headers.get('cache-control'),/no-store/);
-  assert.match(html,/Conclave/);assert.match(html,/99 títulos/);assert.match(html,/app\.js\?v=0\.7\.0/);
+  assert.match(html,/Conclave/);assert.match(html,/99 títulos/);assert.match(html,/app\.js\?v=0\.8\.0/);
   assert.doesNotMatch(html,/INITIAL_INDEX|Horizonte|Tu próxima historia/);
   const catalog=await (await fetch(base+'/api/catalog')).json();assert.deepEqual(catalog,[]);
   const index=await (await fetch(base+'/api/public-index')).json();assert.equal(index.overall,99);
-  const script=await fetch(base+'/app.js?v=0.7.0');assert.equal(script.status,200);assert.match(script.headers.get('cache-control'),/no-store/);
+  const script=await fetch(base+'/app.js?v=0.8.0');assert.equal(script.status,200);assert.match(script.headers.get('cache-control'),/no-store/);
  }finally{await new Promise(r=>server.close(r));}
 });

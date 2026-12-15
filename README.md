@@ -14,3 +14,6 @@ Importación de archivos MP4 propios mediante identificadores TMDB, caché persi
 
 ## v0.7
 The public metadata index is rendered on the server (first 40 of 99 titles), independent of JavaScript and TMDB token. Production defaults to an empty playback library rather than synthetic demo titles. Existing CATALOG_FILE mounts are preserved. Assets use versioned URLs and no-store headers. /api/health reports version, index count and demo setting. No commercial video sources were added.
+
+## v0.8
+Dynamic public metadata refresh is enabled in the production Docker image. The server reads public catalog headings and title links, follows bounded listing pagination, retains the original index on failure, and exposes sync status at /api/index-status. The HTML parser has fixture tests; live access on the deployment host has not been verified. No video extraction or protected access is implemented.
